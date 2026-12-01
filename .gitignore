@@ -2,3 +2,5 @@ devlog.md
 __pycache__/
 *.py
 *$py.class
+notes.txt
+deals.json
