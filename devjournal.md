@@ -48,6 +48,62 @@ Next time, I want to:
 - polish it
 - as always: show up. staring at the screen and doing nothing counts. 
 
+**1/12/2026**
+
+Happy new Month! today I was mentally shitty. still showed up. this is what happened:
+
+What I learned:
+- used what I learned in the previous sessions! buttons are just links hiding in an html soup. I found it in inspect, looped through pages, starting from the main front page
+- json library in python is pretty cool. lets us load the file as a dictionary using `json.loads` and also save, with a dictionary as an argument that is parsed to a json after using `json.loads`
+- dont try to make it flashy. make it work first
+
+Next time, I want to:
+- wire up the api this time
+- think of how i can evolve this, make it better
+- show up. believe in myself
+
+**2/12/2026**
+
+Hi! I gotta go, so I am gonna make it quick. It was a kinda meh session. Got tangled up in gemini api keys and telegram bots. Next time, I try to understand this better. I showed up today even though I didn't want to. That is a win for me. 
+
+What I learned:
+- a .env file is a cool special file used to store info that is not supposed to go public. For example, gemini api keys, db connections. 
+- dotenv library in python manages that .env file. Using the method load_dotenv we can pull all the keys we have written in there!!!
+
+Next time, I want to:
+- sit with my project and understand it a bit better
+- work through any problems and not talk down to myself
+- figure out how to wire up the gemini api key, see it run. 
+
+You are great. Do not be discouraged. 
+
+**3/12/2026**
+wow. it works. i don't know if I feel that good, AI did most of the work. I tried. I understand most of it. I will try to make it better, polish it. 
+
+What I learned:
+- shit is too complex. a million libraries, methods, so much stuff. You cannot learn all of it. No way. No. Way. 
+- you can create large strings in python with new lines using parentheses and the f - string. Example: 
+
+```
+(
+    f"{variable}HEllo!!"
+
+    f"Something else babababab
+    
+)
+```
+
+Next time, I want to:
+- I don't really know. I feel defeated by the AI man. 
+- Showing up is enough4
+
+
+
+  
+
+
+
+
 
 
 

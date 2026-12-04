@@ -4,3 +4,4 @@ __pycache__/
 *$py.class
 notes.txt
 deals.json
+.env
