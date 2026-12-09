@@ -97,6 +97,31 @@ Next time, I want to:
 - I don't really know. I feel defeated by the AI man. 
 - Showing up is enough4
 
+**6/12/2026**
+
+Hello!! I showed up today, even after a full day trip. Tired. Stopping. Don't want to be debugging shit in the morning. 
+
+What I learned:
+- Wired up a database for cleaner storage. `sqlite3` is a library you can import in python that provides a DB API
+- got reminded of basic DB operations. `INSERT into x VALUES()`, `CREATE TABLE`. Good stuff
+
+Next time, I want to:
+- Get this thing running to really see how it works.
+- Find out how i can have it running 24/7
+
+**8/12/2026**
+
+Hello. I sat too long today. I have to rest. 25 minute timer turned into 2 hour cram. NOT good.
+
+What I learned:
+- wired up the DB better and set it to be saved in a specific directory
+- the lite LLM is a bit weak. I gotta see to that
+
+Next time, I want to:
+- Stop at 25 mins and take a break.
+- Test run again. 
+- Show up
+
 
 
   
