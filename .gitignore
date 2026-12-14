@@ -1,8 +1,9 @@
-devlog.md
+devjournal.md
 __pycache__/
-*.py
 *$py.class
 notes.txt
-deals.json
 .env
 *.db
+*.sqlite
+*.sqlite3
+venv/
